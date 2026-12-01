@@ -9003,5 +9003,55 @@
     "count": 1,
     "reason": "content_extraction_failed",
     "timestamp": "2026-11-27T10:42:57.569496"
+  },
+  "https://a16z.simplecast.com/episodes/what-happens-when-making-the-game-becomes-the-game-spawn-ZB_dGw7H": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-01T18:23:23.719320"
+  },
+  "https://a16z.simplecast.com/episodes/why-the-road-to-rosie-starts-with-a-vacuum-matic-QkfBfhYW": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-01T18:23:23.725380"
+  },
+  "https://a16z.simplecast.com/episodes/what-actually-makes-a-startup-defensible-andrey-fradkin-jm3UQSDA": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-01T18:23:23.733202"
+  },
+  "https://a16z.simplecast.com/episodes/if-ai-can-do-the-math-what-do-the-mathematicians-do-OoSy9OFi": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-01T18:23:23.746203"
+  },
+  "https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-01T18:23:23.757948"
+  },
+  "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-01T18:24:23.779892"
+  },
+  "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-01T18:24:23.892231"
+  },
+  "https://blogs.nvidia.com/blog/geonemo-open-toolkit/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-01T18:24:23.898749"
+  },
+  "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-01T18:24:23.983591"
+  },
+  "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-01T18:24:24.052086"
   }
 }
