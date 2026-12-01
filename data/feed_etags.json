@@ -1,8 +1,8 @@
 {
   "https://www.ycombinator.com/blog/rss/": {
-    "etag": "W/\"2b1db54ff6d96001f35e50a85572bf13\"",
+    "etag": "W/\"37cf75b51cb8338d64935ff6548f329c\"",
     "last_modified": null,
-    "updated": "2026-12-01T18:23:21.334325"
+    "updated": "2026-12-01T18:54:45.014754"
   },
   "https://feeds.simplecast.com/JGE3yC0V": {
     "etag": "W/\"158c4fbd269a4428e7ae9d95b402c48c\"",
@@ -70,14 +70,14 @@
     "updated": "2026-12-01T18:23:49.282372"
   },
   "https://deepmind.google/blog/rss.xml": {
-    "etag": "\"1QSpUg\"",
+    "etag": "\"hAXqjg\"",
     "last_modified": null,
-    "updated": "2026-12-01T18:24:13.683207"
+    "updated": "2026-12-01T18:55:58.516789"
   },
   "https://blog.research.google/feeds/posts/default": {
     "etag": null,
     "last_modified": "Sat, 28 Nov 2026 21:13:01 GMT",
-    "updated": "2026-12-01T18:24:17.726284"
+    "updated": "2026-12-01T18:55:58.973603"
   },
   "https://www.microsoft.com/en-us/research/feed/": {
     "etag": "\"7a3ffa65d81688f80994c97db9329fdc\"",
@@ -97,12 +97,12 @@
   "https://bair.berkeley.edu/blog/feed.xml": {
     "etag": "\"572e3-65fdb8cdc7a80-gzip\"",
     "last_modified": "Mon, 09 Nov 2026 17:47:06 GMT",
-    "updated": "2026-12-01T18:24:31.011758"
+    "updated": "2026-12-01T18:56:01.268338"
   },
   "https://blog.langchain.dev/rss/": {
     "etag": null,
-    "last_modified": "Tue, 01 Dec 2026 08:00:03 GMT",
-    "updated": "2026-12-01T18:24:31.415467"
+    "last_modified": "Tue, 01 Dec 2026 08:00:25 GMT",
+    "updated": "2026-12-01T18:56:01.942227"
   },
   "https://replicate.com/blog/rss": {
     "etag": "W/\"11aa3-1a1e73f3e20\"",
@@ -116,8 +116,8 @@
   },
   "https://discord.com/blog/rss.xml": {
     "etag": null,
-    "last_modified": "Sun, 29 Nov 2026 20:28:34 GMT",
-    "updated": "2026-12-01T18:24:44.122539"
+    "last_modified": "Sun, 29 Nov 2026 20:29:14 GMT",
+    "updated": "2026-12-01T18:56:06.991997"
   },
   "https://supabase.com/blog/rss.xml": {
     "etag": "W/\"843ac0eb87b12057ad3c49c8f2cf6b40\"",
@@ -125,9 +125,9 @@
     "updated": "2026-11-24T12:13:08.659802"
   },
   "https://vercel.com/atom": {
-    "etag": "W/\"be29fab759995f4942f2d42a66f1fa85\"",
+    "etag": "W/\"51819f59722196175c08dcd84e0cb3c8\"",
     "last_modified": null,
-    "updated": "2026-12-01T18:24:33.489485"
+    "updated": "2026-12-01T18:56:03.423842"
   },
   "https://blog.cloudflare.com/rss/": {
     "etag": null,
