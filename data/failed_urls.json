@@ -9085,8 +9085,13 @@
     "timestamp": "2026-12-02T23:41:02.441845"
   },
   "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program": {
+    "count": 2,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-03T00:06:51.871675"
+  },
+  "https://openai.com/index/introducing-data-residency-in-europe/": {
     "count": 1,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-02T23:41:14.300181"
+    "timestamp": "2026-12-03T00:06:44.916172"
   }
 }
