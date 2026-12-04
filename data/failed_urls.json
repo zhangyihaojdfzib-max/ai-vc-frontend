@@ -9005,9 +9005,9 @@
     "timestamp": "2026-11-27T10:42:57.569496"
   },
   "https://a16z.simplecast.com/episodes/what-happens-when-making-the-game-becomes-the-game-spawn-ZB_dGw7H": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-02T23:40:07.910749"
+    "timestamp": "2026-12-04T03:01:48.442429"
   },
   "https://a16z.simplecast.com/episodes/why-the-road-to-rosie-starts-with-a-vacuum-matic-QkfBfhYW": {
     "count": 2,
@@ -9055,9 +9055,9 @@
     "timestamp": "2026-12-01T18:24:24.052086"
   },
   "https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-02T23:40:07.888626"
+    "timestamp": "2026-12-04T03:01:48.437541"
   },
   "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/": {
     "count": 1,
@@ -9085,13 +9085,53 @@
     "timestamp": "2026-12-02T23:41:02.441845"
   },
   "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-03T00:06:51.871675"
+    "timestamp": "2026-12-04T03:02:41.966055"
   },
   "https://openai.com/index/introducing-data-residency-in-europe/": {
     "count": 1,
     "reason": "content_extraction_failed",
     "timestamp": "2026-12-03T00:06:44.916172"
+  },
+  "https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-04T03:01:48.432267"
+  },
+  "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-04T03:02:23.916488"
+  },
+  "https://openai.com/index/introducing-businesses-chatgpt/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-04T03:02:26.100329"
+  },
+  "https://openai.com/index/introducing-gpt-realtime/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-04T03:02:28.259570"
+  },
+  "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-04T03:02:34.635418"
+  },
+  "https://blogs.nvidia.com/blog/grid-data-centers/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-04T03:02:34.725585"
+  },
+  "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-04T03:02:34.730666"
+  },
+  "https://stripe.com/blog/pqc": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-04T03:02:41.912999"
   }
 }
