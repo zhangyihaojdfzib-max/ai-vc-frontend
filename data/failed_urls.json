@@ -9105,9 +9105,9 @@
     "timestamp": "2026-12-04T03:02:23.916488"
   },
   "https://openai.com/index/introducing-businesses-chatgpt/": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-04T03:02:26.100329"
+    "timestamp": "2026-12-08T13:00:51.954967"
   },
   "https://openai.com/index/introducing-gpt-realtime/": {
     "count": 1,
@@ -9125,13 +9125,38 @@
     "timestamp": "2026-12-04T03:02:34.725585"
   },
   "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-04T03:02:34.730666"
+    "timestamp": "2026-12-08T13:00:59.053071"
   },
   "https://stripe.com/blog/pqc": {
+    "count": 2,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-08T13:01:13.332654"
+  },
+  "https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm": {
     "count": 1,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-04T03:02:41.912999"
+    "timestamp": "2026-12-08T12:59:47.744227"
+  },
+  "https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-08T12:59:47.750886"
+  },
+  "https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-08T12:59:47.755872"
+  },
+  "https://blogs.nvidia.com/blog/neurips-open-models-research/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-08T13:00:58.960846"
+  },
+  "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-08T13:00:59.048351"
   }
 }
