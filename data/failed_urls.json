@@ -9130,9 +9130,9 @@
     "timestamp": "2026-12-08T13:00:59.053071"
   },
   "https://stripe.com/blog/pqc": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-08T13:01:13.332654"
+    "timestamp": "2026-12-09T14:32:11.078470"
   },
   "https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm": {
     "count": 1,
@@ -9150,13 +9150,23 @@
     "timestamp": "2026-12-08T12:59:47.755872"
   },
   "https://blogs.nvidia.com/blog/neurips-open-models-research/": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-08T13:00:58.960846"
+    "timestamp": "2026-12-09T14:31:59.461578"
   },
   "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/": {
+    "count": 2,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-09T14:31:59.453040"
+  },
+  "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/": {
     "count": 1,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-08T13:00:59.048351"
+    "timestamp": "2026-12-09T14:31:59.244789"
+  },
+  "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-09T14:32:10.920758"
   }
 }
