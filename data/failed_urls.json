@@ -9120,14 +9120,14 @@
     "timestamp": "2026-12-04T03:02:34.635418"
   },
   "https://blogs.nvidia.com/blog/grid-data-centers/": {
-    "count": 1,
-    "reason": "content_extraction_failed",
-    "timestamp": "2026-12-04T03:02:34.725585"
-  },
-  "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/": {
     "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-08T13:00:59.053071"
+    "timestamp": "2026-12-10T16:13:28.573920"
+  },
+  "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/": {
+    "count": 3,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-10T16:13:28.517201"
   },
   "https://stripe.com/blog/pqc": {
     "count": 3,
@@ -9135,38 +9135,48 @@
     "timestamp": "2026-12-09T14:32:11.078470"
   },
   "https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-08T12:59:47.744227"
+    "timestamp": "2026-12-10T16:12:38.695098"
   },
   "https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-08T12:59:47.750886"
+    "timestamp": "2026-12-10T16:12:38.492346"
   },
   "https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-08T12:59:47.755872"
+    "timestamp": "2026-12-10T16:12:38.684948"
   },
   "https://blogs.nvidia.com/blog/neurips-open-models-research/": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-09T14:31:59.461578"
+    "timestamp": "2026-12-10T16:13:28.270856"
   },
   "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-09T14:31:59.453040"
+    "timestamp": "2026-12-10T16:13:28.400439"
   },
   "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-09T14:31:59.244789"
+    "timestamp": "2026-12-10T16:13:28.392904"
   },
   "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026": {
+    "count": 2,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-10T16:13:41.419216"
+  },
+  "https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj": {
     "count": 1,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-09T14:32:10.920758"
+    "timestamp": "2026-12-10T16:12:38.498220"
+  },
+  "https://a16z.simplecast.com/episodes/the-parts-bottlenecking-american-manufacturing-amca-R74YhN8Y": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-10T16:12:38.505961"
   }
 }
