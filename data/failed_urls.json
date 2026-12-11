@@ -9060,9 +9060,9 @@
     "timestamp": "2026-12-04T03:01:48.437541"
   },
   "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-11T17:27:06.483723"
+    "timestamp": "2026-12-11T17:51:41.195287"
   },
   "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/": {
     "count": 1,
@@ -9115,9 +9115,9 @@
     "timestamp": "2026-12-04T03:02:28.259570"
   },
   "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-11T17:27:06.286063"
+    "timestamp": "2026-12-11T17:51:41.186982"
   },
   "https://blogs.nvidia.com/blog/grid-data-centers/": {
     "count": 3,
@@ -9185,18 +9185,18 @@
     "timestamp": "2026-12-11T17:25:58.642784"
   },
   "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-11T17:27:06.532284"
+    "timestamp": "2026-12-11T17:51:41.000049"
   },
   "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-11T17:27:15.328712"
+    "timestamp": "2026-12-11T17:51:44.323165"
   },
   "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-11T17:27:15.696453"
+    "timestamp": "2026-12-11T17:51:44.164460"
   }
 }
