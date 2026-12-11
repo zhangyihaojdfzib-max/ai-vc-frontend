@@ -1,0 +1,110 @@
+---
+title: The Open Data Behind Nemotron Models
+title_original: The Open Data Behind Nemotron Models
+date: '2026-12-10'
+source: Hugging Face Blog
+source_url: https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
+author: ''
+summary: '[翻译失败，原文如下]
+
+
+  # The Open Data Behind Nemotron Models
+
+
+  Explore the released training data behind Nemotron 3 and 3.5 models, how it was
+  built, and where ...'
+categories:
+- 未分类
+tags: []
+draft: false
+translated_at: '2026-12-11T17:27:08.763617'
+---
+
+[翻译失败，原文如下]
+
+# The Open Data Behind Nemotron Models
+
+Explore the released training data behind Nemotron 3 and 3.5 models, how it was built, and where to find it on Hugging Face.
+
+![Hero image for The Open Data Behind Nemotron Models](/images/posts/ad7e6f87f3ab.png)
+
+## TL;DR
+
+- Nemotron is among the industry’s most open model families, with Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL each scoring 83 out of 100 on the Artificial Analysis Openness Index.
+- In its September 2026 review of 16 notable open model releases, Mozilla identified Nemotron as the only model family making any training data available.
+- Our investments in synthetic data generation enable us to create and release high-quality training data at scale.
+- Explore the pretraining and post-training datasets behind Nemotron 3 and 3.5 on Hugging Face, where each NVIDIA dataset card identifies the models it helped train.
+
+## Open data you can build on
+
+![Hero image for The Open Data Behind Nemotron Models](/images/posts/10ac9dd13980.png)
+
+Figure 1. A high-level view of Nemotron Open Data across the lifecycle.
+
+Nemotron builds on years of contributions from the open-source community, from web corpora like Common Crawl and open-source code to models that help generate synthetic training data. We curate, enrich and verify this data and release many of the resulting datasets alongside our models and training recipes, so others can build on our work.
+
+Independent assessments reflect our commitment to openness. Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL each score 83 out of 100 on theArtificial Analysis Openness Index, which evaluates model availability, training data access and transparency into how models are built.
+
+Training data is a particularly important differentiator. In itsSeptember 2026 State of Open Source AI report, Mozilla reviewed 16 notable open model releases and identified Nemotron as the only model family making any training data available.
+
+![Hero image for The Open Data Behind Nemotron Models](/images/posts/f066f0203dc4.png)
+
+Figure 2. Mozilla, The State of Open Source AI (Sept. 2026). Light green means partial or gated.
+
+The datasets we release represent a subset of the data used to train Nemotron models. For image data, we release annotations and pointers to the source images. As the family has grown fromNemotron 3 Nano,3 Superand3 Ultrato theNemotron 3.5 models, we have made released data easier to navigate.
+
+We plan to invest$26 billion over five years, the majority of which will support open model development. As the Nemotron family grows, we aim to make more of the underlying training data available to the community.
+
+Across the seven Nemotron 3 and 3.5 models covered in this post, 72 Hugging Face datasets used in training are publicly available.
+
+## What we release at each training stage
+
+### Pretraining
+
+Pretraining teaches a model language, code and world knowledge. Nemotron 3 Nano and 3 Super trained on about 25 trillion tokens and 3 Ultra on about 20 trillion. Thereleased corporainclude Nemotron-CC, English web text filtered from Common Crawl, which makes up 9.1 trillion tokens of 3 Ultra’s mix. They also includeNemotron-Pretraining-Code(curated GitHub code plus synthetic code),Nemotron-CC-Mathand specialized sets for STEM reasoning, scientific coding and law. Some of this data is synthetic, such as web pages rephrased or translated and domain material like math solutions and legal text.
+
+### Post-training
+
+Post-training builds on a model’s foundational knowledge to develop specific capabilities and behaviors. Two principal techniques we use are supervised fine-tuning (SFT) and reinforcement learning (RL).
+
+#### Supervised fine-tuning (SFT)
+
+SFT teaches a pretrained model to follow instructions, reason step by step and use tools, using example conversations and solutions. NVIDIA has released SFT datasets for chat and instruction following, math, science, code and software engineering, agentic tool use, safety and multilingual use, gathered in theNemotron-Post-Training collectionon Hugging Face. Much of this data is synthetic, built from prompts from curated sources with answers written by strong open teacher models, then filtered and verified.
+
+#### Reinforcement learning (RL)
+
+In RL, the model practices on tasks that can be checked automatically, such as unit tests for code, known answers for math and schema checks for tool calls, and learns from the scores. The model generates responses or takes actions that are scored during RL, so the released data is the set of prompts and environments.
+
+For Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Lightning, NVIDIA publishes each model’s RL training blends, built onNeMo Gym, with the mix of released datasets. The seven public blends for 3 Ultra alone hold about 338,000 prompts, and about a quarter of them train instruction following, with most of the rest covering tool use, software engineering, math and coding.
+
+## How we use synthetic data
+
+Our ability to generate high-quality synthetic data at scale is one of the reasons we’re able to share so much training data.
+
+Synthetic data generation enables us to create targeted training examples, such as step-by-step math solutions or multi-turn tool use, without relying exclusively on manually collected and annotated data. It also creates opportunities for organizations to share useful training data without exposing sensitive or proprietary source records.
+
+We generate synthetic training data using a range of open models, including DeepSeek, GLM, gpt-oss, Kimi, Mistral, phi-4, Qwen and our own Nemotron models. No Nemotron model starts from the weights of these generating models. Nemotron 3.5 Bolt E4B builds on Google’s Gemma model. The generating models are documented in dataset cards, model cards and technical reports.
+
+Before generated examples are used for training, they go through three kinds of checks.
+
+1. Structural checksdrop malformed examples, and filters remove repetitive reasoning.
+2. Automated verifications, including compilers, numerical checks and language identification, catch wrong or broken outputs.
+3. Targeted filtersflag and remove outputs that align with specific political entities or promote nationalistic narratives. We continue to improve these filters as we review the released data.
+
+These checks also run on chat data. Dataset cards name the model that generated each chat dataset, so anyone can inspect the data and tell us what they find.
+
+Open datasets are also educational resources. By sharing our training data and documenting how we create it, we give developers practical examples to learn from, experiment with and build upon. We hope this helps more organizations develop their own synthetic data capabilities and contribute to the growing commons of open training data.
+
+## Start building with Nemotron
+
+Explore the open Nemotron models,pretrainingandpost-trainingdatasets, and training recipes on Hugging Face. Each NVIDIA dataset card identifies the Nemotron models it helped train, alongside information about its creation and license.
+
+Use NVIDIANeMo Data Designerto generate your own synthetic training data andNeMo Gymto build reinforcement learning environments.
+
+Visit theNemotron developer pagefor technical resources and connect with the developer community on theNVIDIA Developer ForumandDiscord.
+
+---
+
+> 本文由AI自动翻译，原文链接：[The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models)
+> 
+> 翻译时间：2026-12-11 17:27
