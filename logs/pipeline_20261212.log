@@ -1,0 +1,318 @@
+2026-12-12 16:18:53,149 - INFO - 项目根目录: /home/runner/work/ai-vc-frontend/ai-vc-frontend
+2026-12-12 16:18:53,149 - INFO - 配置文件: /home/runner/work/ai-vc-frontend/ai-vc-frontend/data/sources.yaml
+2026-12-12 16:18:53,186 - INFO - ============================================================
+2026-12-12 16:18:53,186 - INFO - 开始处理 - 2026-12-12 16:18:53
+2026-12-12 16:18:53,186 - INFO - 参数: source=None, max=5, workers=3
+2026-12-12 16:18:53,186 - INFO - ============================================================
+2026-12-12 16:18:53,186 - INFO - 处理源: Y Combinator
+2026-12-12 16:18:53,445 - INFO - [ycombinator] 从RSS获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:18:53,446 - INFO -   没有新文章
+2026-12-12 16:18:53,446 - INFO - 处理源: Andreessen Horowitz (a16z)
+2026-12-12 16:18:55,572 - INFO - [a16z] 从RSS获取 5 篇待处理文章（共 748 篇未处理）
+2026-12-12 16:18:55,578 - INFO -   [1/5] What If Superintelligence Belonged to Everyone? | ...
+2026-12-12 16:18:55,578 - INFO -   [2/5] The Missing Layer Between AI Models and Real Work ...
+2026-12-12 16:18:55,580 - INFO -   [3/5] The Zero-Person Biotech | Tacit Labs’ Nicole Fitzg...
+2026-12-12 16:18:55,880 - WARNING -     内容获取失败，跳过
+2026-12-12 16:18:55,882 - WARNING -     内容获取失败，跳过
+2026-12-12 16:18:55,882 - WARNING -     内容获取失败，跳过
+2026-12-12 16:18:55,888 - INFO -   [4/5] The Parts Bottlenecking American Manufacturing | A...
+2026-12-12 16:18:55,895 - INFO -   [5/5] Sam Altman: “We’re on the Eve of the Singularity”...
+2026-12-12 16:18:56,023 - WARNING -     内容获取失败，跳过
+2026-12-12 16:18:56,032 - WARNING -     内容获取失败，跳过
+2026-12-12 16:18:56,038 - INFO - 处理源: 红杉资本 (Sequoia)
+2026-12-12 16:18:56,299 - ERROR - [sequoia] Sitemap获取失败: 404 Client Error: Not Found for url: https://sequoiacap.com/post-sitemap.xml
+2026-12-12 16:18:56,300 - INFO -   没有新文章
+2026-12-12 16:18:56,300 - INFO - 处理源: Greylock Partners
+2026-12-12 16:18:56,494 - INFO - [greylock] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:18:56,495 - INFO -   没有新文章
+2026-12-12 16:18:56,495 - INFO - 处理源: Union Square Ventures
+2026-12-12 16:18:56,907 - ERROR - [usv] RSS获取失败: 404 Client Error: Not Found for url: https://www.usv.com/feed
+2026-12-12 16:18:56,908 - INFO -   没有新文章
+2026-12-12 16:18:56,908 - INFO - 处理源: Unusual Ventures
+2026-12-12 16:18:57,151 - INFO - [unusual-ventures] Feed未更新 (304)
+2026-12-12 16:18:57,152 - INFO -   没有新文章
+2026-12-12 16:18:57,152 - INFO - 处理源: First Round Review
+2026-12-12 16:18:57,154 - WARNING - [Playwright] 初始化失败: name 'Page' is not defined
+2026-12-12 16:18:57,453 - INFO - [first-round-review] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:18:57,576 - INFO - [first-round-review] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:18:57,706 - INFO - [first-round-review] 从Sitemap获取 5 篇待处理文章（共 843 篇未处理）
+2026-12-12 16:18:57,708 - INFO -   [1/5] ...
+2026-12-12 16:18:58,087 - INFO -     提取: 3 文本块, 1 图片
+2026-12-12 16:18:58,088 - INFO -     开始翻译正文（406 字符）...
+2026-12-12 16:18:58,088 - INFO -     翻译第 1/1 段...
+2026-12-12 16:18:58,909 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: c8cd16f9-5747-4dc8-8aea-fa037a0f5c1f)
+2026-12-12 16:18:58,909 - INFO -     生成元数据...
+2026-12-12 16:18:59,527 - ERROR -     元数据生成失败: Error code: 402 - Insufficient Balance (request_id: c0157ba4-b135-4d23-b2d6-5835700e16af)
+2026-12-12 16:18:59,528 - INFO -     ✓ 生成文章: 2024-12-10-first-round-review-d92212fe.md
+2026-12-12 16:19:01,533 - INFO -   [2/5] ...
+2026-12-12 16:19:01,911 - INFO -     提取: 3 文本块, 1 图片
+2026-12-12 16:19:01,912 - INFO -     开始翻译正文（412 字符）...
+2026-12-12 16:19:01,912 - INFO -     翻译第 1/1 段...
+2026-12-12 16:19:02,538 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: a9154ff8-00c2-4bec-8bee-120b94f5f3cf)
+2026-12-12 16:19:02,538 - INFO -     生成元数据...
+2026-12-12 16:19:03,160 - ERROR -     元数据生成失败: Error code: 402 - Insufficient Balance (request_id: 6cb8dcb0-25ae-4dd7-a649-771a183ba052)
+2026-12-12 16:19:03,161 - INFO -     ✓ 生成文章: 2024-12-10-first-round-review-f81e57bf.md
+2026-12-12 16:19:05,165 - INFO -   [3/5] ...
+2026-12-12 16:19:05,495 - INFO -     提取: 3 文本块, 1 图片
+2026-12-12 16:19:05,496 - INFO -     开始翻译正文（411 字符）...
+2026-12-12 16:19:05,496 - INFO -     翻译第 1/1 段...
+2026-12-12 16:19:06,131 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: 838f5ceb-0e9e-41ad-a3b3-7175697bead4)
+2026-12-12 16:19:06,131 - INFO -     生成元数据...
+2026-12-12 16:19:06,755 - ERROR -     元数据生成失败: Error code: 402 - Insufficient Balance (request_id: 337540b0-4c79-42a0-88ec-c1abd2717b8c)
+2026-12-12 16:19:06,756 - INFO -     ✓ 生成文章: 2024-12-10-first-round-review-afb2dbe6.md
+2026-12-12 16:19:08,760 - INFO -   [4/5] ...
+2026-12-12 16:19:09,072 - INFO -     提取: 3 文本块, 1 图片
+2026-12-12 16:19:09,073 - INFO -     开始翻译正文（402 字符）...
+2026-12-12 16:19:09,073 - INFO -     翻译第 1/1 段...
+2026-12-12 16:19:09,690 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: cd1e39bc-60e1-4c10-b971-dfbeb01920a4)
+2026-12-12 16:19:09,690 - INFO -     生成元数据...
+2026-12-12 16:19:10,313 - ERROR -     元数据生成失败: Error code: 402 - Insufficient Balance (request_id: 07706320-8005-4a9d-a2fc-c33b783bd682)
+2026-12-12 16:19:10,314 - INFO -     ✓ 生成文章: 2024-12-10-first-round-review-87d7a8ee.md
+2026-12-12 16:19:12,319 - INFO -   [5/5] ...
+2026-12-12 16:19:12,541 - INFO -     提取: 3 文本块, 0 图片
+2026-12-12 16:19:12,542 - INFO -     开始翻译正文（378 字符）...
+2026-12-12 16:19:12,542 - INFO -     翻译第 1/1 段...
+2026-12-12 16:19:13,180 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: 31d603a5-ec1e-46ff-b0a9-3f0e0476e16d)
+2026-12-12 16:19:13,180 - INFO -     生成元数据...
+2026-12-12 16:19:13,805 - ERROR -     元数据生成失败: Error code: 402 - Insufficient Balance (request_id: 723c988c-8ad7-40e5-be5f-32c682433431)
+2026-12-12 16:19:13,806 - INFO -     ✓ 生成文章: 2024-10-16-first-round-review-1532d0fb.md
+2026-12-12 16:19:15,892 - INFO - 处理源: NFX
+2026-12-12 16:19:16,217 - INFO - [nfx] 从RSS获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:16,218 - INFO -   没有新文章
+2026-12-12 16:19:16,218 - INFO - 处理源: Point Nine Capital
+2026-12-12 16:19:16,446 - INFO - [point-nine] 从RSS获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:16,447 - INFO -   没有新文章
+2026-12-12 16:19:16,448 - INFO - 处理源: Boldstart Ventures
+2026-12-12 16:19:16,634 - INFO - [boldstart] Feed未更新 (304)
+2026-12-12 16:19:16,635 - INFO -   没有新文章
+2026-12-12 16:19:16,635 - INFO - 处理源: Paul Graham
+2026-12-12 16:19:16,929 - INFO - [paul-graham] 从RSS获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:16,929 - INFO -   没有新文章
+2026-12-12 16:19:16,929 - INFO - 处理源: Benedict Evans
+2026-12-12 16:19:17,248 - INFO - [benedict-evans] Feed未更新 (304)
+2026-12-12 16:19:17,249 - INFO -   没有新文章
+2026-12-12 16:19:17,249 - INFO - 处理源: Fred Wilson (AVC)
+2026-12-12 16:19:18,048 - ERROR - [fred-wilson] RSS获取失败: 500 Server Error: Internal Server Error for url: https://avc.com/feed/
+2026-12-12 16:19:18,049 - INFO -   没有新文章
+2026-12-12 16:19:18,049 - INFO - 处理源: Brad Feld
+2026-12-12 16:19:18,181 - INFO - [brad-feld] Feed未更新 (304)
+2026-12-12 16:19:18,182 - INFO -   没有新文章
+2026-12-12 16:19:18,182 - INFO - 处理源: Bill Gurley
+2026-12-12 16:19:18,279 - ERROR - [bill-gurley] RSS获取失败: 403 Client Error: Forbidden for url: https://abovethecrowd.com/feed/
+2026-12-12 16:19:18,280 - INFO -   没有新文章
+2026-12-12 16:19:18,280 - INFO - 处理源: Andrew Chen
+2026-12-12 16:19:18,548 - INFO - [andrew-chen] Feed未更新 (304)
+2026-12-12 16:19:18,549 - INFO -   没有新文章
+2026-12-12 16:19:18,549 - INFO - 处理源: Hunter Walk
+2026-12-12 16:19:18,672 - ERROR - [hunter-walk] RSS获取失败: 403 Client Error: Forbidden for url: https://hunterwalk.com/feed/
+2026-12-12 16:19:18,672 - INFO -   没有新文章
+2026-12-12 16:19:18,672 - INFO - 处理源: Jason Lemkin (SaaStr)
+2026-12-12 16:19:18,880 - ERROR - [saastr] RSS获取失败: 403 Client Error: Forbidden for url: https://www.saastr.com/feed/
+2026-12-12 16:19:18,881 - INFO -   没有新文章
+2026-12-12 16:19:18,881 - INFO - 处理源: Tomasz Tunguz
+2026-12-12 16:19:19,052 - INFO - [tomasz-tunguz] 从RSS获取 1 篇待处理文章（共 1 篇未处理）
+2026-12-12 16:19:19,053 - INFO -   [1/1] An A for Effort...
+2026-12-12 16:19:19,439 - INFO -     提取: 16 文本块, 3 图片
+2026-12-12 16:19:19,440 - INFO -     开始翻译正文（5104 字符）...
+2026-12-12 16:19:19,440 - INFO -     翻译第 1/1 段...
+2026-12-12 16:19:20,081 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: 6447d124-91fc-4ece-b9fe-056a7dd2f0c9)
+2026-12-12 16:19:20,081 - INFO -     生成元数据...
+2026-12-12 16:19:20,735 - ERROR -     元数据生成失败: Error code: 402 - Insufficient Balance (request_id: 580429f5-9147-48ca-98fd-06dd14a41a5c)
+2026-12-12 16:19:20,736 - INFO -     ✓ 生成文章: 2026-12-11-tomasz-tunguz-9ff4e429.md
+2026-12-12 16:19:20,740 - INFO - 处理源: OpenAI
+2026-12-12 16:19:21,121 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:21,210 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:21,308 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:21,386 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:21,462 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:21,537 - INFO - [openai] 从Sitemap获取 1 篇待处理文章（共 1 篇未处理）
+2026-12-12 16:19:21,607 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:21,700 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:21,814 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:21,906 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:22,039 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:22,140 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:22,266 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:22,356 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:22,447 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:22,593 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:22,702 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:22,785 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:22,868 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:22,957 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:23,045 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:23,139 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:23,267 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:23,348 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:23,428 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:23,543 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:23,622 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:23,707 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:23,795 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:23,878 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:23,996 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:24,091 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:24,183 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:24,320 - INFO - [openai] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:24,482 - INFO - [openai] 从Sitemap获取 4 篇待处理文章（共 108 篇未处理）
+2026-12-12 16:19:24,485 - INFO -   [1/5] ...
+2026-12-12 16:19:24,657 - INFO -     提取: 3 文本块, 0 图片
+2026-12-12 16:19:24,658 - INFO -     开始翻译正文（598 字符）...
+2026-12-12 16:19:24,658 - INFO -     翻译第 1/1 段...
+2026-12-12 16:19:25,303 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: c1cb5a99-c388-48ea-bc01-ea0ea0d2a7a5)
+2026-12-12 16:19:25,303 - INFO -     生成元数据...
+2026-12-12 16:19:25,929 - ERROR -     元数据生成失败: Error code: 402 - Insufficient Balance (request_id: 57f929ad-76f8-43a0-9ab8-5934846a3f24)
+2026-12-12 16:19:25,930 - INFO -     ✓ 生成文章: 2026-12-12-openai-48912b4e.md
+2026-12-12 16:19:27,940 - INFO -   [2/5] ...
+2026-12-12 16:19:28,136 - INFO -     提取: 29 文本块, 0 图片
+2026-12-12 16:19:28,137 - INFO -     开始翻译正文（7571 字符）...
+2026-12-12 16:19:28,137 - INFO -     翻译第 1/1 段...
+2026-12-12 16:19:28,767 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: 3c25ca80-dad7-43bd-861e-e1b95392bcd6)
+2026-12-12 16:19:28,767 - INFO -     生成元数据...
+2026-12-12 16:19:29,399 - ERROR -     元数据生成失败: Error code: 402 - Insufficient Balance (request_id: 9a9e5603-9926-4fe1-92e8-40b3b87bf513)
+2026-12-12 16:19:29,400 - INFO -     ✓ 生成文章: 2026-12-08-openai-ce9cfa24.md
+2026-12-12 16:19:31,405 - INFO -   [3/5] ...
+2026-12-12 16:19:31,801 - INFO -     提取: 34 文本块, 4 图片
+2026-12-12 16:19:31,802 - INFO -     开始翻译正文（11806 字符）...
+2026-12-12 16:19:31,802 - INFO -     翻译第 1/2 段...
+2026-12-12 16:19:32,429 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: 305f9bff-00b9-412c-a8c8-149bd9bf8df0)
+2026-12-12 16:19:32,429 - INFO -     翻译第 2/2 段...
+2026-12-12 16:19:33,061 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: d062f0f1-28d4-4f4d-9b35-12b30f59d904)
+2026-12-12 16:19:33,062 - INFO -     生成元数据...
+2026-12-12 16:19:33,679 - ERROR -     元数据生成失败: Error code: 402 - Insufficient Balance (request_id: 2f591a92-f6bc-4b26-a160-727bff4ad460)
+2026-12-12 16:19:33,680 - INFO -     ✓ 生成文章: 2026-12-08-openai-d6e43cd3.md
+2026-12-12 16:19:35,685 - INFO -   [4/5] ...
+2026-12-12 16:19:36,183 - INFO -     提取: 25 文本块, 5 图片
+2026-12-12 16:19:36,184 - INFO -     开始翻译正文（5565 字符）...
+2026-12-12 16:19:36,184 - INFO -     翻译第 1/1 段...
+2026-12-12 16:19:36,800 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: ae279ca3-7d6a-4c8d-bd6c-794069a5a8c7)
+2026-12-12 16:19:36,800 - INFO -     生成元数据...
+2026-12-12 16:19:37,425 - ERROR -     元数据生成失败: Error code: 402 - Insufficient Balance (request_id: 273274d5-f03d-4e72-8760-0b949dfdca84)
+2026-12-12 16:19:37,426 - INFO -     ✓ 生成文章: 2026-12-08-openai-c39cdcab.md
+2026-12-12 16:19:39,431 - INFO -   [5/5] ...
+2026-12-12 16:19:39,885 - INFO -     提取: 20 文本块, 4 图片
+2026-12-12 16:19:39,886 - INFO -     开始翻译正文（2539 字符）...
+2026-12-12 16:19:39,886 - INFO -     翻译第 1/1 段...
+2026-12-12 16:19:40,519 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: fbd97ac1-f535-4720-9bc6-844cd3c97bc3)
+2026-12-12 16:19:40,519 - INFO -     生成元数据...
+2026-12-12 16:19:41,128 - ERROR -     元数据生成失败: Error code: 402 - Insufficient Balance (request_id: 17a292eb-2586-4ae6-8a60-70a85971907e)
+2026-12-12 16:19:41,129 - INFO -     ✓ 生成文章: 2026-12-08-openai-4d906b81.md
+2026-12-12 16:19:43,134 - INFO - 处理源: Anthropic
+2026-12-12 16:19:43,290 - INFO - [anthropic] 从Sitemap获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:43,291 - INFO -   没有新文章
+2026-12-12 16:19:43,291 - INFO - 处理源: Google DeepMind
+2026-12-12 16:19:43,502 - INFO - [deepmind] 从RSS获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:43,503 - INFO -   没有新文章
+2026-12-12 16:19:43,503 - INFO - 处理源: Google AI Blog
+2026-12-12 16:19:44,153 - INFO - [google-ai] 从RSS获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:44,154 - INFO -   没有新文章
+2026-12-12 16:19:44,154 - INFO - 处理源: Microsoft Research
+2026-12-12 16:19:45,563 - INFO - [microsoft-research] 从RSS获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:45,564 - INFO -   没有新文章
+2026-12-12 16:19:45,564 - INFO - 处理源: NVIDIA AI Blog
+2026-12-12 16:19:45,640 - INFO - [nvidia-ai] Feed未更新 (304)
+2026-12-12 16:19:45,641 - INFO -   没有新文章
+2026-12-12 16:19:45,641 - INFO - 处理源: Hugging Face Blog
+2026-12-12 16:19:46,502 - INFO - [huggingface] Feed未更新 (304)
+2026-12-12 16:19:46,504 - INFO -   没有新文章
+2026-12-12 16:19:46,504 - INFO - 处理源: Berkeley AI Research (BAIR)
+2026-12-12 16:19:47,100 - INFO - [berkeley-ai] 从RSS获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:47,101 - INFO -   没有新文章
+2026-12-12 16:19:47,101 - INFO - 处理源: Stanford HAI
+2026-12-12 16:19:47,233 - INFO - [stanford-hai] 从RSS获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:47,233 - INFO -   没有新文章
+2026-12-12 16:19:47,233 - INFO - 处理源: LangChain Blog
+2026-12-12 16:19:47,717 - INFO - [langchain] 从RSS获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:47,717 - INFO -   没有新文章
+2026-12-12 16:19:47,717 - INFO - 处理源: Replicate Blog
+2026-12-12 16:19:47,916 - INFO - [replicate] Feed未更新 (304)
+2026-12-12 16:19:47,917 - INFO -   没有新文章
+2026-12-12 16:19:47,917 - INFO - 处理源: Airbnb Engineering
+2026-12-12 16:19:48,265 - INFO - [airbnb-engineering] 从RSS获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:48,266 - INFO -   没有新文章
+2026-12-12 16:19:48,266 - INFO - 处理源: Stripe Blog
+2026-12-12 16:19:48,393 - INFO - [stripe-blog] 从RSS获取 2 篇待处理文章（共 2 篇未处理）
+2026-12-12 16:19:48,394 - INFO -   [1/2] Launch and grow your business faster with Stripe i...
+2026-12-12 16:19:48,395 - INFO -   [2/2] Inside the 100 fastest-growing AI companies on Str...
+2026-12-12 16:19:48,736 - WARNING -     内容获取失败，跳过
+2026-12-12 16:19:48,909 - WARNING -     内容获取失败，跳过
+2026-12-12 16:19:48,916 - INFO - 处理源: Cloudflare Blog
+2026-12-12 16:19:49,058 - INFO - [cloudflare-blog] 从RSS获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:49,059 - INFO -   没有新文章
+2026-12-12 16:19:49,059 - INFO - 处理源: Vercel Blog
+2026-12-12 16:19:49,289 - INFO - [vercel-blog] 从RSS获取 5 篇待处理文章（共 25 篇未处理）
+2026-12-12 16:19:49,290 - INFO -   [1/5] Two-factor authentication required for all Vercel ...
+2026-12-12 16:19:49,291 - INFO -   [2/5] Request Vercel Connect connectors for approval...
+2026-12-12 16:19:49,291 - INFO -   [3/5] GPT-6.3 Astra now available on AI Gateway...
+2026-12-12 16:19:49,493 - INFO -     提取: 12 文本块, 0 图片
+2026-12-12 16:19:49,494 - INFO -     开始翻译正文（1558 字符）...
+2026-12-12 16:19:49,494 - INFO -     翻译第 1/1 段...
+2026-12-12 16:19:49,608 - INFO -     提取: 11 文本块, 0 图片
+2026-12-12 16:19:49,608 - INFO -     开始翻译正文（2047 字符）...
+2026-12-12 16:19:49,608 - INFO -     翻译第 1/1 段...
+2026-12-12 16:19:49,678 - INFO -     提取: 11 文本块, 0 图片
+2026-12-12 16:19:49,679 - INFO -     开始翻译正文（1808 字符）...
+2026-12-12 16:19:49,679 - INFO -     翻译第 1/1 段...
+2026-12-12 16:19:50,200 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: e96e4e30-bb64-4275-b50b-ca30295f391f)
+2026-12-12 16:19:50,200 - INFO -     生成元数据...
+2026-12-12 16:19:50,300 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: 921f7068-1f63-4b5a-b9d3-897764d62ea0)
+2026-12-12 16:19:50,300 - INFO -     生成元数据...
+2026-12-12 16:19:50,318 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: 6fefc3e7-a14b-4c76-bcfc-a4140199f7a0)
+2026-12-12 16:19:50,318 - INFO -     生成元数据...
+2026-12-12 16:19:50,851 - ERROR -     元数据生成失败: Error code: 402 - Insufficient Balance (request_id: 09f72b76-85e2-44f9-a48e-c26ff8541af5)
+2026-12-12 16:19:50,852 - INFO -     ✓ 生成文章: 2026-12-11-vercel-blog-16b3c508.md
+2026-12-12 16:19:50,857 - INFO -   [4/5] Vercel CLI supports OIDC token exchange...
+2026-12-12 16:19:50,927 - ERROR -     元数据生成失败: Error code: 402 - Insufficient Balance (request_id: 54fe53ff-9981-4bb5-b9c0-a93cda7e7a17)
+2026-12-12 16:19:50,928 - INFO -     ✓ 生成文章: 2026-12-11-vercel-blog-a23021fb.md
+2026-12-12 16:19:50,932 - INFO -   [5/5] Vercel Drains can now deliver logs, traces, and an...
+2026-12-12 16:19:50,947 - ERROR -     元数据生成失败: Error code: 402 - Insufficient Balance (request_id: 150962ea-1112-4ac6-88b7-c8db74c89af0)
+2026-12-12 16:19:50,948 - INFO -     ✓ 生成文章: 2026-12-11-vercel-blog-8e05d04e.md
+2026-12-12 16:19:51,118 - INFO -     提取: 7 文本块, 0 图片
+2026-12-12 16:19:51,119 - INFO -     开始翻译正文（751 字符）...
+2026-12-12 16:19:51,119 - INFO -     翻译第 1/1 段...
+2026-12-12 16:19:51,457 - INFO -     提取: 16 文本块, 2 图片
+2026-12-12 16:19:51,458 - INFO -     开始翻译正文（1779 字符）...
+2026-12-12 16:19:51,458 - INFO -     翻译第 1/1 段...
+2026-12-12 16:19:51,737 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: f15c276a-d927-4230-9575-995113633480)
+2026-12-12 16:19:51,737 - INFO -     生成元数据...
+2026-12-12 16:19:52,086 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: 0765b9aa-3c70-436a-8cc4-ca050924dbb2)
+2026-12-12 16:19:52,086 - INFO -     生成元数据...
+2026-12-12 16:19:52,359 - ERROR -     元数据生成失败: Error code: 402 - Insufficient Balance (request_id: 5dce02f4-7f15-47ca-9c4d-914b5864fef6)
+2026-12-12 16:19:52,360 - INFO -     ✓ 生成文章: 2026-12-04-vercel-blog-23868a74.md
+2026-12-12 16:19:52,759 - ERROR -     元数据生成失败: Error code: 402 - Insufficient Balance (request_id: 42de24d7-0342-4ad4-b241-2f3ff744eb44)
+2026-12-12 16:19:52,760 - INFO -     ✓ 生成文章: 2026-12-04-vercel-blog-885a4d14.md
+2026-12-12 16:19:52,767 - INFO - 处理源: Databricks Blog
+2026-12-12 16:19:52,900 - INFO - [databricks-blog] 从RSS获取 2 篇待处理文章（共 2 篇未处理）
+2026-12-12 16:19:52,901 - INFO -   [1/2] How Traackr built AI-native creator marketing on D...
+2026-12-12 16:19:52,902 - INFO -   [2/2] Surface and govern cloud secrets with Unity Catalo...
+2026-12-12 16:19:53,320 - INFO -     提取: 37 文本块, 3 图片
+2026-12-12 16:19:53,321 - INFO -     开始翻译正文（10947 字符）...
+2026-12-12 16:19:53,322 - INFO -     翻译第 1/2 段...
+2026-12-12 16:19:53,589 - INFO -     提取: 28 文本块, 3 图片
+2026-12-12 16:19:53,590 - INFO -     开始翻译正文（5254 字符）...
+2026-12-12 16:19:53,590 - INFO -     翻译第 1/1 段...
+2026-12-12 16:19:53,935 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: ba9e12d7-82c6-4297-b434-3eab751c5877)
+2026-12-12 16:19:53,936 - INFO -     翻译第 2/2 段...
+2026-12-12 16:19:54,213 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: 218a093b-7aba-41fe-9e66-6c265157df63)
+2026-12-12 16:19:54,213 - INFO -     生成元数据...
+2026-12-12 16:19:54,562 - ERROR -     翻译失败: Error code: 402 - Insufficient Balance (request_id: 25c8f22e-47c5-4656-ba40-27ab2b4f7fdd)
+2026-12-12 16:19:54,562 - INFO -     生成元数据...
+2026-12-12 16:19:54,844 - ERROR -     元数据生成失败: Error code: 402 - Insufficient Balance (request_id: 4cbe3ad3-2de4-43a0-b8e0-c9c51efa1e35)
+2026-12-12 16:19:54,845 - INFO -     ✓ 生成文章: 2026-12-10-databricks-blog-1f694eb3.md
+2026-12-12 16:19:55,191 - ERROR -     元数据生成失败: Error code: 402 - Insufficient Balance (request_id: 2369ae8e-d3d7-4355-b0ba-530e64f30bd3)
+2026-12-12 16:19:55,192 - INFO -     ✓ 生成文章: 2026-12-11-databricks-blog-870d9616.md
+2026-12-12 16:19:55,197 - INFO - 处理源: Spotify Engineering
+2026-12-12 16:19:55,466 - INFO - [spotify-engineering] 从RSS获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:55,467 - INFO -   没有新文章
+2026-12-12 16:19:55,467 - INFO - 处理源: DoorDash Engineering
+2026-12-12 16:19:55,586 - INFO - [doordash-engineering] 从RSS获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:55,587 - INFO -   没有新文章
+2026-12-12 16:19:55,587 - INFO - 处理源: Discord Engineering
+2026-12-12 16:19:55,679 - INFO - [discord-engineering] 从RSS获取 0 篇待处理文章（共 0 篇未处理）
+2026-12-12 16:19:55,680 - INFO -   没有新文章
+2026-12-12 16:19:55,680 - INFO - 处理源: Supabase Blog
+2026-12-12 16:19:55,809 - INFO - [supabase-blog] Feed未更新 (304)
+2026-12-12 16:19:55,810 - INFO -   没有新文章
+2026-12-12 16:19:55,810 - INFO - ============================================================
+2026-12-12 16:19:55,810 - INFO - 处理完成！共处理 18 篇文章
+2026-12-12 16:19:55,810 - INFO - ============================================================

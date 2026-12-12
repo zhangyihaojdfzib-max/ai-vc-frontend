@@ -9135,9 +9135,9 @@
     "timestamp": "2026-12-09T14:32:11.078470"
   },
   "https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-10T16:12:38.695098"
+    "timestamp": "2026-12-12T16:18:56.032602"
   },
   "https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS": {
     "count": 3,
@@ -9170,19 +9170,19 @@
     "timestamp": "2026-12-11T17:27:15.690847"
   },
   "https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-11T17:25:58.538880"
+    "timestamp": "2026-12-12T16:18:55.889077"
   },
   "https://a16z.simplecast.com/episodes/the-parts-bottlenecking-american-manufacturing-amca-R74YhN8Y": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-11T17:25:58.552006"
+    "timestamp": "2026-12-12T16:18:56.023407"
   },
   "https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-11T17:25:58.642784"
+    "timestamp": "2026-12-12T16:18:55.880296"
   },
   "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/": {
     "count": 2,
@@ -9190,13 +9190,18 @@
     "timestamp": "2026-12-11T17:51:41.000049"
   },
   "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-11T17:51:44.323165"
+    "timestamp": "2026-12-12T16:19:48.909943"
   },
   "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-11T17:51:44.164460"
+    "timestamp": "2026-12-12T16:19:48.736131"
+  },
+  "https://a16z.simplecast.com/episodes/what-if-superintelligence-belonged-to-everyone-prime-intellect-1R31CvIJ": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-12T16:18:55.895551"
   }
 }
