@@ -9180,9 +9180,9 @@
     "timestamp": "2026-12-12T16:18:56.023407"
   },
   "https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-12T16:18:55.880296"
+    "timestamp": "2026-12-13T15:18:14.926338"
   },
   "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/": {
     "count": 2,
@@ -9200,8 +9200,23 @@
     "timestamp": "2026-12-12T16:19:48.736131"
   },
   "https://a16z.simplecast.com/episodes/what-if-superintelligence-belonged-to-everyone-prime-intellect-1R31CvIJ": {
+    "count": 2,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-13T15:18:14.969433"
+  },
+  "https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU": {
     "count": 1,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-12T16:18:55.895551"
+    "timestamp": "2026-12-13T15:18:14.917890"
+  },
+  "https://a16z.simplecast.com/episodes/who-decides-which-ai-model-is-best-arena-sTiYg57c": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-13T15:18:14.976603"
+  },
+  "https://a16z.simplecast.com/episodes/the-missile-gap-building-the-arsenal-for-modern-warfare-xH8tWF_c": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-13T15:18:14.995689"
   }
 }
