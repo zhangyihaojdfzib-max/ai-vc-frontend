@@ -9090,9 +9090,9 @@
     "timestamp": "2026-12-04T03:02:41.966055"
   },
   "https://openai.com/index/introducing-data-residency-in-europe/": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-03T00:06:44.916172"
+    "timestamp": "2026-12-13T15:46:50.622177"
   },
   "https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX": {
     "count": 1,
@@ -9218,5 +9218,15 @@
     "count": 1,
     "reason": "content_extraction_failed",
     "timestamp": "2026-12-13T15:18:14.995689"
+  },
+  "https://openai.com/index/new-and-improved-content-moderation-tooling/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-13T15:46:48.492697"
+  },
+  "https://openai.com/index/new-tools-for-chatgpt-enterprise/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-13T15:46:52.754245"
   }
 }
