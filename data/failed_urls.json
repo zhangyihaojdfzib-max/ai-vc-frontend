@@ -9200,24 +9200,24 @@
     "timestamp": "2026-12-12T16:19:48.736131"
   },
   "https://a16z.simplecast.com/episodes/what-if-superintelligence-belonged-to-everyone-prime-intellect-1R31CvIJ": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-13T15:18:14.969433"
+    "timestamp": "2026-12-14T16:40:16.583240"
   },
   "https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-13T15:18:14.917890"
+    "timestamp": "2026-12-14T16:40:16.603293"
   },
   "https://a16z.simplecast.com/episodes/who-decides-which-ai-model-is-best-arena-sTiYg57c": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-13T15:18:14.976603"
+    "timestamp": "2026-12-14T16:40:16.792133"
   },
   "https://a16z.simplecast.com/episodes/the-missile-gap-building-the-arsenal-for-modern-warfare-xH8tWF_c": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-13T15:18:14.995689"
+    "timestamp": "2026-12-14T16:40:16.823514"
   },
   "https://openai.com/index/new-and-improved-content-moderation-tooling/": {
     "count": 1,
@@ -9228,5 +9228,10 @@
     "count": 1,
     "reason": "content_extraction_failed",
     "timestamp": "2026-12-13T15:46:52.754245"
+  },
+  "https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-14T16:40:16.633902"
   }
 }
