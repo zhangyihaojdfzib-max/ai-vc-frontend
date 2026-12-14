@@ -1,8 +1,8 @@
 {
   "https://www.ycombinator.com/blog/rss/": {
-    "etag": "W/\"bb175a4414c59768fd4ef9e67ecf1c4a\"",
+    "etag": "W/\"d3644a8d21766e7a559228b31ec1226b\"",
     "last_modified": null,
-    "updated": "2026-12-14T16:40:13.931046"
+    "updated": "2026-12-14T17:07:08.196933"
   },
   "https://feeds.simplecast.com/JGE3yC0V": {
     "etag": "W/\"9ba8857d4f2c98a2020dd9f91952fef3\"",
@@ -77,17 +77,17 @@
   "https://blog.research.google/feeds/posts/default": {
     "etag": null,
     "last_modified": "Mon, 7 Dec 2026 21:44:12 GMT",
-    "updated": "2026-12-14T16:41:15.161023"
+    "updated": "2026-12-14T17:08:15.851113"
   },
   "https://www.microsoft.com/en-us/research/feed/": {
-    "etag": "\"a46e8430893df7c14e418ec96f0266f5\"",
-    "last_modified": "Mon, 14 Dec 2026 12:13:19 GMT",
-    "updated": "2026-12-14T16:41:18.703082"
+    "etag": "\"439e411c67432f898b7c695c7daccd36\"",
+    "last_modified": "Mon, 14 Dec 2026 17:06:59 GMT",
+    "updated": "2026-12-14T17:08:19.593935"
   },
   "https://blogs.nvidia.com/feed/": {
-    "etag": "\"d19f6fe0cb52280e5be651ffb56ade20-gzip\"",
-    "last_modified": "Fri, 11 Dec 2026 17:24:11 GMT",
-    "updated": "2026-12-11T17:51:40.636914"
+    "etag": "\"dd400a4a19b31af76f8010259ef74988-gzip\"",
+    "last_modified": "Mon, 14 Dec 2026 17:03:14 GMT",
+    "updated": "2026-12-14T17:08:24.782032"
   },
   "https://huggingface.co/blog/feed.xml": {
     "etag": "W/\"43bbe-IYD8SA9X5QPs2QtdwwRiQ9DX0VU\"",
@@ -97,12 +97,12 @@
   "https://bair.berkeley.edu/blog/feed.xml": {
     "etag": "\"91934-661ddf1d22546-gzip\"",
     "last_modified": "Sat, 05 Dec 2026 07:28:53 GMT",
-    "updated": "2026-12-14T16:41:19.393069"
+    "updated": "2026-12-14T17:08:25.700929"
   },
   "https://blog.langchain.dev/rss/": {
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 08:00:02 GMT",
-    "updated": "2026-12-14T16:41:20.184703"
+    "last_modified": "Mon, 14 Dec 2026 16:51:49 GMT",
+    "updated": "2026-12-14T17:08:26.576720"
   },
   "https://replicate.com/blog/rss": {
     "etag": "W/\"11aa3-1a1e73f3e20\"",
@@ -116,8 +116,8 @@
   },
   "https://discord.com/blog/rss.xml": {
     "etag": null,
-    "last_modified": "Fri, 11 Dec 2026 18:57:43 GMT",
-    "updated": "2026-12-14T16:41:30.351551"
+    "last_modified": "Fri, 11 Dec 2026 19:10:11 GMT",
+    "updated": "2026-12-14T17:08:29.926339"
   },
   "https://supabase.com/blog/rss.xml": {
     "etag": "W/\"8bff63a086e51b8b8165e3496a10a1fc\"",
