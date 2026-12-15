@@ -9065,24 +9065,24 @@
     "timestamp": "2026-12-11T17:51:41.195287"
   },
   "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-14T17:08:25.012285"
+    "timestamp": "2026-12-15T21:04:31.283428"
   },
   "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-02T23:41:02.165499"
+    "timestamp": "2026-12-15T21:04:31.619430"
   },
   "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-02T23:41:02.334079"
+    "timestamp": "2026-12-15T21:04:31.627839"
   },
   "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-02T23:41:02.441845"
+    "timestamp": "2026-12-15T21:04:31.952599"
   },
   "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program": {
     "count": 3,
@@ -9205,19 +9205,19 @@
     "timestamp": "2026-12-14T16:40:16.583240"
   },
   "https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-14T16:40:16.603293"
+    "timestamp": "2026-12-15T21:03:15.781265"
   },
   "https://a16z.simplecast.com/episodes/who-decides-which-ai-model-is-best-arena-sTiYg57c": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-14T16:40:16.792133"
+    "timestamp": "2026-12-15T21:03:16.079948"
   },
   "https://a16z.simplecast.com/episodes/the-missile-gap-building-the-arsenal-for-modern-warfare-xH8tWF_c": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-14T16:40:16.823514"
+    "timestamp": "2026-12-15T21:03:16.197738"
   },
   "https://openai.com/index/new-and-improved-content-moderation-tooling/": {
     "count": 1,
@@ -9230,13 +9230,28 @@
     "timestamp": "2026-12-13T15:46:52.754245"
   },
   "https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-14T16:40:16.633902"
+    "timestamp": "2026-12-15T21:03:15.963672"
   },
   "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/": {
+    "count": 2,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-15T21:04:31.428453"
+  },
+  "https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J": {
     "count": 1,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-14T17:08:25.244410"
+    "timestamp": "2026-12-15T21:03:15.852021"
+  },
+  "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-15T21:04:55.804241"
+  },
+  "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-15T21:04:55.883666"
   }
 }
