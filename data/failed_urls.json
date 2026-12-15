@@ -8515,9 +8515,9 @@
     "timestamp": "2026-10-26T07:41:28.720363"
   },
   "https://openai.com/index/chatgpt-ads-expands-26-new-countries/": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-10-26T07:17:16.475254"
+    "timestamp": "2026-12-15T21:25:29.802141"
   },
   "https://a16z.simplecast.com/episodes/openai-when-ai-agents-use-computers-faster-than-you-QLF23qpt": {
     "count": 2,
@@ -9245,13 +9245,13 @@
     "timestamp": "2026-12-15T21:03:15.852021"
   },
   "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-15T21:04:55.804241"
+    "timestamp": "2026-12-15T21:25:45.244408"
   },
   "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-15T21:04:55.883666"
+    "timestamp": "2026-12-15T21:25:45.056889"
   }
 }
