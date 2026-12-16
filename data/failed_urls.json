@@ -9055,9 +9055,9 @@
     "timestamp": "2026-12-01T18:24:24.052086"
   },
   "https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-04T03:01:48.437541"
+    "timestamp": "2026-12-16T13:02:33.775704"
   },
   "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/": {
     "count": 3,
@@ -9095,9 +9095,9 @@
     "timestamp": "2026-12-13T15:46:50.622177"
   },
   "https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-04T03:01:48.432267"
+    "timestamp": "2026-12-16T13:02:33.761247"
   },
   "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/": {
     "count": 1,
@@ -9230,9 +9230,9 @@
     "timestamp": "2026-12-13T15:46:52.754245"
   },
   "https://a16z.simplecast.com/episodes/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-tZWswrYn": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-15T21:03:15.963672"
+    "timestamp": "2026-12-16T13:02:33.689395"
   },
   "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/": {
     "count": 2,
@@ -9240,18 +9240,23 @@
     "timestamp": "2026-12-15T21:04:31.428453"
   },
   "https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-15T21:03:15.852021"
+    "timestamp": "2026-12-16T13:02:33.727527"
   },
   "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-15T21:25:45.244408"
+    "timestamp": "2026-12-16T13:03:25.829521"
   },
   "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-15T21:25:45.056889"
+    "timestamp": "2026-12-16T13:03:25.616538"
+  },
+  "https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-16T13:02:33.697835"
   }
 }
