@@ -9015,9 +9015,9 @@
     "timestamp": "2026-12-02T23:40:08.122487"
   },
   "https://a16z.simplecast.com/episodes/what-actually-makes-a-startup-defensible-andrey-fradkin-jm3UQSDA": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-02T23:40:07.900782"
+    "timestamp": "2026-12-18T07:35:44.203484"
   },
   "https://a16z.simplecast.com/episodes/if-ai-can-do-the-math-what-do-the-mathematicians-do-OoSy9OFi": {
     "count": 2,
@@ -9035,9 +9035,9 @@
     "timestamp": "2026-12-01T18:24:23.779892"
   },
   "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-01T18:24:23.892231"
+    "timestamp": "2026-12-18T07:36:44.578567"
   },
   "https://blogs.nvidia.com/blog/geonemo-open-toolkit/": {
     "count": 1,
@@ -9070,19 +9070,19 @@
     "timestamp": "2026-12-15T21:04:31.283428"
   },
   "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-15T21:04:31.619430"
+    "timestamp": "2026-12-18T07:36:44.301558"
   },
   "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-15T21:04:31.627839"
+    "timestamp": "2026-12-18T07:36:44.210765"
   },
   "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-15T21:04:31.952599"
+    "timestamp": "2026-12-18T07:36:44.592720"
   },
   "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program": {
     "count": 3,
@@ -9095,9 +9095,9 @@
     "timestamp": "2026-12-13T15:46:50.622177"
   },
   "https://a16z.simplecast.com/episodes/why-it-still-matters-to-know-whats-ai-pangrams-max-spero-HCxtfBPX": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-16T13:02:33.761247"
+    "timestamp": "2026-12-18T07:35:44.194356"
   },
   "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/": {
     "count": 1,
@@ -9235,14 +9235,14 @@
     "timestamp": "2026-12-16T13:02:33.689395"
   },
   "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-15T21:04:31.428453"
+    "timestamp": "2026-12-18T07:36:44.295262"
   },
   "https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-16T13:02:33.727527"
+    "timestamp": "2026-12-18T07:35:43.944485"
   },
   "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse": {
     "count": 3,
@@ -9255,8 +9255,18 @@
     "timestamp": "2026-12-16T13:03:25.616538"
   },
   "https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB": {
+    "count": 2,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-18T07:35:43.956547"
+  },
+  "https://a16z.simplecast.com/episodes/why-venture-is-still-undersized-stepstones-brian-borton-gdHqqlCZ": {
     "count": 1,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-16T13:02:33.697835"
+    "timestamp": "2026-12-18T07:35:43.963582"
+  },
+  "https://stripe.com/blog/atlas-10-year-census": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-18T07:36:52.708413"
   }
 }
