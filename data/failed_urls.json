@@ -7160,9 +7160,9 @@
     "timestamp": "2026-07-30T05:00:52.036132"
   },
   "https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices/": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-07-27T06:02:02.981452"
+    "timestamp": "2026-12-18T07:56:53.738067"
   },
   "https://openai.com/index/the-next-evolution-of-the-agents-sdk/": {
     "count": 1,
@@ -9265,8 +9265,13 @@
     "timestamp": "2026-12-18T07:35:43.963582"
   },
   "https://stripe.com/blog/atlas-10-year-census": {
+    "count": 2,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-18T07:57:11.723396"
+  },
+  "https://openai.com/index/new-ways-to-manage-your-data-in-chatgpt/": {
     "count": 1,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-18T07:36:52.708413"
+    "timestamp": "2026-12-18T07:57:05.087765"
   }
 }
