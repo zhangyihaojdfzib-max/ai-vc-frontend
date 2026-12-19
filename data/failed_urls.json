@@ -9010,9 +9010,9 @@
     "timestamp": "2026-12-04T03:01:48.442429"
   },
   "https://a16z.simplecast.com/episodes/why-the-road-to-rosie-starts-with-a-vacuum-matic-QkfBfhYW": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-02T23:40:08.122487"
+    "timestamp": "2026-12-19T07:17:32.444511"
   },
   "https://a16z.simplecast.com/episodes/what-actually-makes-a-startup-defensible-andrey-fradkin-jm3UQSDA": {
     "count": 3,
@@ -9020,9 +9020,9 @@
     "timestamp": "2026-12-18T07:35:44.203484"
   },
   "https://a16z.simplecast.com/episodes/if-ai-can-do-the-math-what-do-the-mathematicians-do-OoSy9OFi": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-02T23:40:08.136474"
+    "timestamp": "2026-12-19T07:17:32.463600"
   },
   "https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J": {
     "count": 1,
@@ -9255,23 +9255,33 @@
     "timestamp": "2026-12-16T13:03:25.616538"
   },
   "https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-18T07:35:43.956547"
+    "timestamp": "2026-12-19T07:17:32.331461"
   },
   "https://a16z.simplecast.com/episodes/why-venture-is-still-undersized-stepstones-brian-borton-gdHqqlCZ": {
-    "count": 1,
-    "reason": "content_extraction_failed",
-    "timestamp": "2026-12-18T07:35:43.963582"
-  },
-  "https://stripe.com/blog/atlas-10-year-census": {
     "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-18T07:57:11.723396"
+    "timestamp": "2026-12-19T07:17:32.316247"
+  },
+  "https://stripe.com/blog/atlas-10-year-census": {
+    "count": 3,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-19T07:18:39.620982"
   },
   "https://openai.com/index/new-ways-to-manage-your-data-in-chatgpt/": {
     "count": 1,
     "reason": "content_extraction_failed",
     "timestamp": "2026-12-18T07:57:05.087765"
+  },
+  "https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-19T07:17:32.324081"
+  },
+  "https://stripe.com/blog/introducing-stripe-vault": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-19T07:18:39.600343"
   }
 }
