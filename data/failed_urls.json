@@ -9280,8 +9280,8 @@
     "timestamp": "2026-12-19T07:17:32.324081"
   },
   "https://stripe.com/blog/introducing-stripe-vault": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-19T07:18:39.600343"
+    "timestamp": "2026-12-19T07:39:12.177160"
   }
 }
