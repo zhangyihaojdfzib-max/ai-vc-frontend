@@ -9288,5 +9288,10 @@
     "count": 1,
     "reason": "content_extraction_failed",
     "timestamp": "2026-12-20T07:27:20.027124"
+  },
+  "https://openai.com/index/chatgpt-memory-dreaming/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-20T07:48:09.958056"
   }
 }
