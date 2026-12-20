@@ -8980,9 +8980,9 @@
     "timestamp": "2026-11-27T10:42:16.827658"
   },
   "https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-11-27T10:42:16.834192"
+    "timestamp": "2026-12-20T07:27:20.289982"
   },
   "https://openai.com/index/introducing-gpt-6-cyber/": {
     "count": 1,
@@ -9025,9 +9025,9 @@
     "timestamp": "2026-12-19T07:17:32.463600"
   },
   "https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-01T18:23:23.757948"
+    "timestamp": "2026-12-20T07:27:20.275788"
   },
   "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/": {
     "count": 1,
@@ -9260,9 +9260,9 @@
     "timestamp": "2026-12-19T07:17:32.331461"
   },
   "https://a16z.simplecast.com/episodes/why-venture-is-still-undersized-stepstones-brian-borton-gdHqqlCZ": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-19T07:17:32.316247"
+    "timestamp": "2026-12-20T07:27:20.038246"
   },
   "https://stripe.com/blog/atlas-10-year-census": {
     "count": 3,
@@ -9275,13 +9275,18 @@
     "timestamp": "2026-12-18T07:57:05.087765"
   },
   "https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO": {
-    "count": 1,
-    "reason": "content_extraction_failed",
-    "timestamp": "2026-12-19T07:17:32.324081"
-  },
-  "https://stripe.com/blog/introducing-stripe-vault": {
     "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-19T07:39:12.177160"
+    "timestamp": "2026-12-20T07:27:20.047855"
+  },
+  "https://stripe.com/blog/introducing-stripe-vault": {
+    "count": 3,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-20T07:28:14.890592"
+  },
+  "https://a16z.simplecast.com/episodes/martin-casado-go-find-the-frontier-dialectic-kUNKUC1g": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-20T07:27:20.027124"
   }
 }
