@@ -8980,9 +8980,9 @@
     "timestamp": "2026-11-27T10:42:16.827658"
   },
   "https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-20T07:27:20.289982"
+    "timestamp": "2026-12-21T08:11:54.677275"
   },
   "https://openai.com/index/introducing-gpt-6-cyber/": {
     "count": 1,
@@ -9025,9 +9025,9 @@
     "timestamp": "2026-12-19T07:17:32.463600"
   },
   "https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-20T07:27:20.275788"
+    "timestamp": "2026-12-21T08:11:54.688010"
   },
   "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/": {
     "count": 1,
@@ -9275,9 +9275,9 @@
     "timestamp": "2026-12-18T07:57:05.087765"
   },
   "https://a16z.simplecast.com/episodes/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-f4aWKcXO": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-20T07:27:20.047855"
+    "timestamp": "2026-12-21T08:11:54.554228"
   },
   "https://stripe.com/blog/introducing-stripe-vault": {
     "count": 3,
@@ -9285,13 +9285,18 @@
     "timestamp": "2026-12-20T07:28:14.890592"
   },
   "https://a16z.simplecast.com/episodes/martin-casado-go-find-the-frontier-dialectic-kUNKUC1g": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-20T07:27:20.027124"
+    "timestamp": "2026-12-21T08:11:54.563407"
   },
   "https://openai.com/index/chatgpt-memory-dreaming/": {
     "count": 1,
     "reason": "content_extraction_failed",
     "timestamp": "2026-12-20T07:48:09.958056"
+  },
+  "https://a16z.simplecast.com/episodes/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-chatterji-ZBb0ha0m": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-21T08:11:54.571740"
   }
 }
