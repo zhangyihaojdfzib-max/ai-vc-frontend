@@ -8705,9 +8705,9 @@
     "timestamp": "2026-11-11T09:04:23.482611"
   },
   "https://a16z.simplecast.com/episodes/mark-hymans-guide-to-living-longer-and-staying-strong-csBJXQYG": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-11-23T10:02:49.861578"
+    "timestamp": "2026-12-24T08:06:22.087857"
   },
   "https://a16z.simplecast.com/episodes/the-health-interventions-actually-worth-your-time-justin-mares-7c97fzV_": {
     "count": 3,
@@ -8940,9 +8940,9 @@
     "timestamp": "2026-12-23T08:07:46.975162"
   },
   "https://a16z.simplecast.com/episodes/inside-salesforces-100-billion-ma-playbook-john-somorjai-taKdd7nQ": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-11-23T10:02:49.850608"
+    "timestamp": "2026-12-24T08:06:22.179667"
   },
   "https://openai.com/index/the-silent-consensus/": {
     "count": 1,
@@ -9305,13 +9305,18 @@
     "timestamp": "2026-12-21T08:40:07.417846"
   },
   "https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-23T08:07:46.837731"
+    "timestamp": "2026-12-24T08:06:21.771611"
   },
   "https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g": {
+    "count": 2,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-24T08:06:21.967762"
+  },
+  "https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea": {
     "count": 1,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-23T08:07:46.844261"
+    "timestamp": "2026-12-24T08:06:21.835259"
   }
 }
