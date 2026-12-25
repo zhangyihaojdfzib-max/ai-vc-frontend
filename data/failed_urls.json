@@ -8665,9 +8665,9 @@
     "timestamp": "2026-11-06T09:04:20.856223"
   },
   "https://a16z.simplecast.com/episodes/the-new-cfo-how-ai-is-rewriting-the-finance-function-figma-cfo-praveer-melwani-z9a_w4ym": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-11-06T09:04:20.878886"
+    "timestamp": "2026-12-25T08:24:41.949747"
   },
   "https://openai.com/index/franklin-templeton/": {
     "count": 3,
@@ -8940,9 +8940,9 @@
     "timestamp": "2026-12-23T08:07:46.975162"
   },
   "https://a16z.simplecast.com/episodes/inside-salesforces-100-billion-ma-playbook-john-somorjai-taKdd7nQ": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-24T08:06:22.179667"
+    "timestamp": "2026-12-25T08:24:41.910929"
   },
   "https://openai.com/index/the-silent-consensus/": {
     "count": 1,
@@ -9310,13 +9310,18 @@
     "timestamp": "2026-12-24T08:06:21.771611"
   },
   "https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-24T08:06:21.967762"
+    "timestamp": "2026-12-25T08:24:41.892747"
   },
   "https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea": {
+    "count": 2,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-25T08:24:41.879695"
+  },
+  "https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66": {
     "count": 1,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-24T08:06:21.835259"
+    "timestamp": "2026-12-25T08:24:41.870034"
   }
 }
