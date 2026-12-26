@@ -8660,14 +8660,14 @@
     "timestamp": "2026-11-04T08:50:27.222252"
   },
   "https://a16z.simplecast.com/episodes/the-new-ai-agents-that-shop-plan-and-gossip-DXsIUYrd": {
-    "count": 1,
-    "reason": "content_extraction_failed",
-    "timestamp": "2026-11-06T09:04:20.856223"
-  },
-  "https://a16z.simplecast.com/episodes/the-new-cfo-how-ai-is-rewriting-the-finance-function-figma-cfo-praveer-melwani-z9a_w4ym": {
     "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-25T08:24:41.949747"
+    "timestamp": "2026-12-26T08:00:52.281791"
+  },
+  "https://a16z.simplecast.com/episodes/the-new-cfo-how-ai-is-rewriting-the-finance-function-figma-cfo-praveer-melwani-z9a_w4ym": {
+    "count": 3,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-26T08:00:52.296281"
   },
   "https://openai.com/index/franklin-templeton/": {
     "count": 3,
@@ -9315,13 +9315,18 @@
     "timestamp": "2026-12-25T08:24:41.892747"
   },
   "https://a16z.simplecast.com/episodes/replay-neal-stephenson-on-the-metaverse-ai-and-what-comes-next-2022-mZn40Fea": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-25T08:24:41.879695"
+    "timestamp": "2026-12-26T08:00:52.147029"
   },
   "https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66": {
+    "count": 2,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-26T08:00:52.169533"
+  },
+  "https://a16z.simplecast.com/episodes/replay-inside-apple-software-design-2019-jO_ntedM": {
     "count": 1,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-25T08:24:41.870034"
+    "timestamp": "2026-12-26T08:00:52.159613"
   }
 }
