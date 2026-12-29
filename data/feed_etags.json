@@ -1,8 +1,8 @@
 {
   "https://www.ycombinator.com/blog/rss/": {
-    "etag": "W/\"88127049358ecc4895b3b072b08be459\"",
+    "etag": "W/\"55d510e6aaa682c8fd5352cac7e40649\"",
     "last_modified": null,
-    "updated": "2026-12-29T08:59:54.704612"
+    "updated": "2026-12-29T09:19:21.101964"
   },
   "https://feeds.simplecast.com/JGE3yC0V": {
     "etag": "W/\"a3390912934407d697a937ebe1bd2321\"",
@@ -70,14 +70,14 @@
     "updated": "2026-12-29T09:00:21.652417"
   },
   "https://deepmind.google/blog/rss.xml": {
-    "etag": "\"-ohc2A\"",
+    "etag": "\"8YtEsA\"",
     "last_modified": null,
-    "updated": "2026-12-29T09:00:44.004778"
+    "updated": "2026-12-29T09:20:33.686617"
   },
   "https://blog.research.google/feeds/posts/default": {
     "etag": null,
     "last_modified": "Sun, 27 Dec 2026 17:59:04 GMT",
-    "updated": "2026-12-29T09:00:44.434014"
+    "updated": "2026-12-29T09:20:34.262315"
   },
   "https://www.microsoft.com/en-us/research/feed/": {
     "etag": "\"38dc9427eaee9a0f8c7ae852afbd5846\"",
@@ -97,7 +97,7 @@
   "https://bair.berkeley.edu/blog/feed.xml": {
     "etag": "\"ac257-6632c7c3921e3-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 22:36:14 GMT",
-    "updated": "2026-12-29T09:00:48.384815"
+    "updated": "2026-12-29T09:20:38.384182"
   },
   "https://blog.langchain.dev/rss/": {
     "etag": null,
@@ -110,14 +110,14 @@
     "updated": "2026-12-18T07:36:51.996730"
   },
   "https://www.databricks.com/feed": {
-    "etag": "W/\"94951560535687050f5b7f17c111f207\"",
-    "last_modified": "Mon, 28 Dec 2026 09:16:21 GMT",
-    "updated": "2026-12-28T09:34:29.101958"
+    "etag": "W/\"1daee828afe7138413e113cfe85bc322\"",
+    "last_modified": "Tue, 29 Dec 2026 09:10:30 GMT",
+    "updated": "2026-12-29T09:20:40.211781"
   },
   "https://discord.com/blog/rss.xml": {
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 18:26:25 GMT",
-    "updated": "2026-12-29T09:00:51.016494"
+    "last_modified": "Sun, 27 Dec 2026 18:27:28 GMT",
+    "updated": "2026-12-29T09:20:40.974801"
   },
   "https://supabase.com/blog/rss.xml": {
     "etag": "W/\"51590e48cd2a62ef76312ada8f830efc\"",
