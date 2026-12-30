@@ -1,8 +1,8 @@
 {
   "https://www.ycombinator.com/blog/rss/": {
-    "etag": "W/\"2a2341b940eaa96ea22f630449791c8e\"",
+    "etag": "W/\"4b056a800183f3cda70955d522926d3e\"",
     "last_modified": null,
-    "updated": "2026-12-30T08:54:54.755919"
+    "updated": "2026-12-30T09:08:43.191357"
   },
   "https://feeds.simplecast.com/JGE3yC0V": {
     "etag": "W/\"cba837c408d8b7a6807b6c35616a6cfb\"",
@@ -77,7 +77,7 @@
   "https://blog.research.google/feeds/posts/default": {
     "etag": null,
     "last_modified": "Sun, 27 Dec 2026 17:59:04 GMT",
-    "updated": "2026-12-30T08:55:57.737883"
+    "updated": "2026-12-30T09:09:48.842051"
   },
   "https://www.microsoft.com/en-us/research/feed/": {
     "etag": "\"6d6177313ea372ae76057fe69b8bf05b\"",
@@ -97,7 +97,7 @@
   "https://bair.berkeley.edu/blog/feed.xml": {
     "etag": "\"ac257-6632c7c3921e3-gzip\"",
     "last_modified": "Mon, 21 Dec 2026 22:36:14 GMT",
-    "updated": "2026-12-30T08:56:00.117052"
+    "updated": "2026-12-30T09:09:52.820168"
   },
   "https://blog.langchain.dev/rss/": {
     "etag": null,
@@ -116,8 +116,8 @@
   },
   "https://discord.com/blog/rss.xml": {
     "etag": null,
-    "last_modified": "Sun, 27 Dec 2026 18:28:35 GMT",
-    "updated": "2026-12-30T08:56:07.499530"
+    "last_modified": "Wed, 30 Dec 2026 05:21:20 GMT",
+    "updated": "2026-12-30T09:09:54.895028"
   },
   "https://supabase.com/blog/rss.xml": {
     "etag": "W/\"51590e48cd2a62ef76312ada8f830efc\"",
