@@ -8610,14 +8610,14 @@
     "timestamp": "2026-11-03T09:12:50.167486"
   },
   "https://a16z.simplecast.com/episodes/how-bending-spoons-built-a-20-billion-compounder-luca-ferrari-etgfvfs0": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-11-04T08:49:10.334711"
+    "timestamp": "2026-12-30T08:54:57.639748"
   },
   "https://a16z.simplecast.com/episodes/the-robots-already-working-in-american-factories-tutor-intelligence-331v57N3": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-11-04T08:49:10.353943"
+    "timestamp": "2026-12-30T08:54:57.599941"
   },
   "https://openai.com/index/credit-saison/": {
     "count": 3,
@@ -9325,9 +9325,9 @@
     "timestamp": "2026-12-29T08:59:58.994103"
   },
   "https://a16z.simplecast.com/episodes/replay-inside-apple-software-design-2019-jO_ntedM": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-29T08:59:58.983036"
+    "timestamp": "2026-12-30T08:54:57.391155"
   },
   "https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/": {
     "count": 1,
@@ -9345,8 +9345,18 @@
     "timestamp": "2026-12-26T08:23:32.674719"
   },
   "https://a16z.simplecast.com/episodes/replay-mellody-hobson-and-ben-horowitz-talk-investing-career-and-star-wars-2016-Oyeh0hmU": {
+    "count": 2,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-30T08:54:57.403638"
+  },
+  "https://a16z.simplecast.com/episodes/replay-designing-a-culture-of-reinvention-2020-bZn_U6zv": {
     "count": 1,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-29T08:59:58.970792"
+    "timestamp": "2026-12-30T08:54:57.444881"
+  },
+  "https://review.firstround.com/articles/stewart-butterfield/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-30T08:54:59.154297"
   }
 }
