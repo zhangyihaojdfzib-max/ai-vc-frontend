@@ -9368,5 +9368,15 @@
     "count": 1,
     "reason": "content_extraction_failed",
     "timestamp": "2026-12-31T08:51:06.573966"
+  },
+  "https://openai.com/index/gpt-5-5-system-card/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-31T09:07:34.229988"
+  },
+  "https://openai.com/index/improving-model-safety-behavior-with-rule-based-rewards/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-31T09:07:49.826922"
   }
 }
