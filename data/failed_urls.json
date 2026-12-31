@@ -8605,9 +8605,9 @@
     "timestamp": "2026-11-03T09:14:26.333042"
   },
   "https://a16z.simplecast.com/episodes/can-ai-fix-professional-networking-inside-cosign-Qm0xoOue": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-11-03T09:12:50.167486"
+    "timestamp": "2026-12-31T08:51:06.563091"
   },
   "https://a16z.simplecast.com/episodes/how-bending-spoons-built-a-20-billion-compounder-luca-ferrari-etgfvfs0": {
     "count": 3,
@@ -9030,9 +9030,9 @@
     "timestamp": "2026-12-21T08:11:54.688010"
   },
   "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-29T09:00:47.528481"
+    "timestamp": "2026-12-31T08:51:56.291698"
   },
   "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/": {
     "count": 3,
@@ -9040,14 +9040,14 @@
     "timestamp": "2026-12-29T09:00:47.723410"
   },
   "https://blogs.nvidia.com/blog/geonemo-open-toolkit/": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-29T09:00:47.733488"
+    "timestamp": "2026-12-31T08:51:56.347602"
   },
   "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-29T09:00:47.896994"
+    "timestamp": "2026-12-31T08:51:56.219047"
   },
   "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/": {
     "count": 1,
@@ -9345,18 +9345,28 @@
     "timestamp": "2026-12-26T08:23:32.674719"
   },
   "https://a16z.simplecast.com/episodes/replay-mellody-hobson-and-ben-horowitz-talk-investing-career-and-star-wars-2016-Oyeh0hmU": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-30T08:54:57.403638"
+    "timestamp": "2026-12-31T08:51:06.501983"
   },
   "https://a16z.simplecast.com/episodes/replay-designing-a-culture-of-reinvention-2020-bZn_U6zv": {
-    "count": 1,
-    "reason": "content_extraction_failed",
-    "timestamp": "2026-12-30T08:54:57.444881"
-  },
-  "https://review.firstround.com/articles/stewart-butterfield/": {
     "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-30T09:08:49.208991"
+    "timestamp": "2026-12-31T08:51:06.538436"
+  },
+  "https://review.firstround.com/articles/stewart-butterfield/": {
+    "count": 3,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-31T08:51:07.614400"
+  },
+  "https://a16z.simplecast.com/episodes/replay-straight-outta-compton-the-interview-2015-xCz5OZFo": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-31T08:51:06.492302"
+  },
+  "https://a16z.simplecast.com/episodes/why-ai-could-turn-small-law-firms-into-billion-dollar-businesses-e8YNZDux": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2026-12-31T08:51:06.573966"
   }
 }
