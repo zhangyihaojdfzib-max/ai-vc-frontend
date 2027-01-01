@@ -8605,9 +8605,9 @@
     "timestamp": "2026-11-03T09:14:26.333042"
   },
   "https://a16z.simplecast.com/episodes/can-ai-fix-professional-networking-inside-cosign-Qm0xoOue": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-31T08:51:06.563091"
+    "timestamp": "2027-01-01T09:05:52.015947"
   },
   "https://a16z.simplecast.com/episodes/how-bending-spoons-built-a-20-billion-compounder-luca-ferrari-etgfvfs0": {
     "count": 3,
@@ -9350,9 +9350,9 @@
     "timestamp": "2026-12-31T08:51:06.501983"
   },
   "https://a16z.simplecast.com/episodes/replay-designing-a-culture-of-reinvention-2020-bZn_U6zv": {
-    "count": 2,
+    "count": 3,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-31T08:51:06.538436"
+    "timestamp": "2027-01-01T09:05:51.828486"
   },
   "https://review.firstround.com/articles/stewart-butterfield/": {
     "count": 3,
@@ -9360,14 +9360,14 @@
     "timestamp": "2026-12-31T08:51:07.614400"
   },
   "https://a16z.simplecast.com/episodes/replay-straight-outta-compton-the-interview-2015-xCz5OZFo": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-31T08:51:06.492302"
+    "timestamp": "2027-01-01T09:05:51.807465"
   },
   "https://a16z.simplecast.com/episodes/why-ai-could-turn-small-law-firms-into-billion-dollar-businesses-e8YNZDux": {
-    "count": 1,
+    "count": 2,
     "reason": "content_extraction_failed",
-    "timestamp": "2026-12-31T08:51:06.573966"
+    "timestamp": "2027-01-01T09:05:52.007158"
   },
   "https://openai.com/index/gpt-5-5-system-card/": {
     "count": 1,
@@ -9378,5 +9378,10 @@
     "count": 1,
     "reason": "content_extraction_failed",
     "timestamp": "2026-12-31T09:07:49.826922"
+  },
+  "https://a16z.simplecast.com/episodes/replay-making-culture-making-influence-dapper-dan-2019-PdLaX77N": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2027-01-01T09:05:51.818948"
   }
 }
