@@ -9388,5 +9388,10 @@
     "count": 1,
     "reason": "content_extraction_failed",
     "timestamp": "2027-01-02T08:43:58.967146"
+  },
+  "https://openai.com/index/democratic-inputs-to-ai/": {
+    "count": 1,
+    "reason": "content_extraction_failed",
+    "timestamp": "2027-01-02T08:57:21.172538"
   }
 }
